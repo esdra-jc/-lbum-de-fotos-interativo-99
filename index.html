@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nosso Álbum</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fx"></canvas>
+
+<!-- CAPA: couro bordô com etiqueta (edite os textos no modo ✎) -->
+<div id="cover"><div class="frame">
+  <i class="stitch"></i>
+  <div class="label">
+    <svg class="orn-top" viewBox="0 0 120 20"><path d="M5 10h40M75 10h40" stroke="#b8924a" fill="none"/><circle cx="60" cy="10" r="4" fill="#b8924a"/><circle cx="50" cy="10" r="2" fill="#b8924a"/><circle cx="70" cy="10" r="2" fill="#b8924a"/></svg>
+    <small data-k="cv_k">Este álbum pertence a</small>
+    <h1 data-k="cv_n">Yasmin</h1>
+    <div class="bigheart" aria-hidden="true">
+      <svg viewBox="0 0 64 58"><defs><radialGradient id="hg" cx="35%" cy="30%"><stop offset="0" stop-color="#ff9aa8"/><stop offset=".6" stop-color="#d9304f"/><stop offset="1" stop-color="#8a1230"/></radialGradient></defs>
+      <path d="M32 56C8 38 2 24 8 12 14 2 28 4 32 16 36 4 50 2 56 12 62 24 56 38 32 56Z" fill="url(#hg)"/><path d="M14 14c4-6 10-5 13 0" stroke="#fff" stroke-opacity=".6" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+      <i class="mh" style="--x:-14px;--d:0s">♥</i><i class="mh" style="--x:12px;--d:.9s">♥</i><i class="mh" style="--x:0px;--d:1.8s">♥</i>
+    </div>
+    <div class="slot oval" data-id="capa" style="aspect-ratio:1/1"></div>
+    <small data-k="cv_t">Um álbum de recordações</small>
+  </div>
+  <em>Toque para abrir</em>
+</div></div>
+
+<!-- LIVRO -->
+<main id="book" hidden>
+  <section id="pages"></section>
+  <nav>
+    <button id="prev" aria-label="Anterior">‹</button>
+    <div class="prog"><span id="pg"></span><i><b id="bar"></b></i></div>
+    <button id="next" aria-label="Próxima">›</button>
+    <button id="mini" aria-label="Música">♫</button>
+    <button id="toc" aria-label="Sumário">☰</button>
+    <button id="edit" aria-label="Editar">✎</button>
+  </nav>
+</main>
+
+<audio id="aud" preload="metadata" loop></audio>
+<script src="script.js"></script>
+</body>
+</html>
